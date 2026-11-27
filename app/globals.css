@@ -1,0 +1,104 @@
+@import "tailwindcss";
+:root {
+  --hero-bg: #f8f6df;
+  --hero-scroll-bg: black;
+  --hero-border: #0a0a0a;
+
+  --hero-nav-bg: #0a0a0a;
+  --hero-nav-text: #ffffff;
+
+  --hero-text: #0a0a0a;
+  --hero-highlight: #f8f6df;
+
+  --hero-button-bg: #0a0a0a;
+  --hero-button-text: #ffffff;
+
+  --about-bg: #ffffff;
+  --about-heading-text: black;
+
+  --about-name-heading: black;
+
+  --about-para: #4a5464;
+
+  --about-button-bg: black;
+  --about-button-text: white;
+
+  --about-story-text: #4a5464;
+  --about-highlight: #d15d54 --tech-bg: white;
+  --tech-para: black;
+  --tech-opacity: 100;
+  --tech-heading-text: black;
+  --project-bg: #fff9f7;
+  --project-border-top: #fffaf8;
+  --project-para: #6b7181;
+  --project-min-heading: black;
+  --contact-bg: white;
+  --contact-heading: black;
+  --contact-para: #6b7181;
+  --project-heading: black;
+  --project-highlight: #d05d54;
+}
+
+.dark {
+  --hero-bg: #0a0a0a;
+  --hero-scroll-bg: black;
+  --hero-border: #f8f1e7;
+
+  --hero-nav-bg: #f8f1e7;
+  --hero-nav-text: #0a0a0a;
+
+  --hero-text: #f8f1e7;
+  --hero-highlight: #f8f1e7;
+
+  --hero-button-bg: #f8f1e7;
+  --hero-button-text: #0a0a0a;
+
+  --about-bg: #111111;
+  --about-heading-text: #ffffff;
+
+  --about-name-heading: white;
+
+  --about-para: white;
+  --about-highlight: white;
+  --about-button-bg: white;
+  --about-button-text: black;
+  --about-story-text: white;
+  --tech-opacity: 60;
+  --tech-bg: #0a0a0a;
+  --tech-heading-text: white;
+  --tech-para: white;
+  --project-bg: #1c1b18;
+  --project-border-top: #fffaf8;
+  --project-para: white;
+  --project-heading: black;
+  --project-highlight: white;
+  --project-min-heading: white;
+  --contact-bg: #151515;
+  --contact-heading: white;
+  --contact-para: white;
+}
+/* 
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+html {
+  scroll-behavior: smooth;
+}

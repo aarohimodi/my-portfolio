@@ -60,7 +60,7 @@ function Navbar() {
         }
       `}
     >
-      <div className="pl-10 md:pl-0 max-w-[1200px] mx-auto items-center h-full grid grid-cols-[1fr_5fr_1fr]">
+      <div className="pl-10 md:pl-0 max-w-[1235px] mx-auto items-center h-full grid grid-cols-[1fr_5fr_1fr]">
         {/* Logo */}
         <div>
           <h1

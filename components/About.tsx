@@ -35,7 +35,7 @@ function About() {
               />
               {/* Experience Badge */}
               <div
-                className="absolute -bottom-6 -left-6 px-6 py-5 text-center 
+                className="absolute -bottom-6 -left-2 md:-left-6 px-6 py-5 text-center 
              bg-[#C78D55] rounded-2xl shadow-xl z-12"
               >
                 <h1 className="text-white font-bold text-4xl">6+</h1>
@@ -116,7 +116,7 @@ function About() {
                 MY Journey
               </h5>
             </div>
-            <h1 className="text-center font-bold text-5xl ">
+            <h1 className="text-center font-bold text-3xl md:text-5xl ">
               A Story |{" "}
               <span className="text-[var(--about-highlight)]">Of Growth</span>
             </h1>

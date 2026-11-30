@@ -41,7 +41,7 @@ function FeaturedProjects() {
               MY WORK
             </h5>
           </div>
-          <h1 className="text-center font-bold text-5xl  ">
+          <h1 className="text-center font-bold text-3xl md:text-5xl  ">
             Featured |{" "}
             <span className="text-[var(--project-highlight)]">Projects</span>
           </h1>
@@ -56,7 +56,7 @@ function FeaturedProjects() {
               return (
                 <button
                   key={tab.name}
-                  className={`flex  gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition-all duration-300 ${
+                  className={`flex  gap-2 rounded-lg px-5 py-2.5 text-[14px] md:text-sm font-semibold transition-all duration-300 ${
                     activeTab === tab.name
                       ? "bg-[#D15D54] text-white shadow-md"
                       : "text-[#586177] hover:bg-[#FEF4F2] hover:text-[#D15D54]"

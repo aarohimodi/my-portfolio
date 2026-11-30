@@ -66,7 +66,7 @@ function Technologies() {
               MY SKILLS
             </h5>
           </div>
-          <h1 className="text-center font-bold text-5xl  text-[var(--tech-heading-text)] ">
+          <h1 className="text-center font-bold text-3xl md:text-5xl  text-[var(--tech-heading-text)] ">
             Technologies | <span className="text-[#D15D54]">Work With</span>
           </h1>
           {/* <p className="w-2xl mx-auto text-center py-6  text-[var(--tech-para)]">

@@ -14,7 +14,7 @@ function SectionHeading({
           {subheading}
         </h5>
       </div>
-      <h1 className="text-center font-bold text-5xl text-[var(--about-heading-text)] ">
+      <h1 className="text-center font-bold text-3xl md:text-5xl text-[var(--about-heading-text)] ">
         {heading} | <span className="text-[#D15D54]">{headingSpan}</span>
       </h1>
     </>

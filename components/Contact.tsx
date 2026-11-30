@@ -1,8 +1,88 @@
+"use client";
 import { Link, Link2, Mail, Map, MapPin, Phone, Send } from "lucide-react";
 import Container from "./Container";
 import { FaLinkedin } from "react-icons/fa";
+import { useState } from "react";
 
 function Contact() {
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    subject: "",
+    message: "",
+  });
+
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState({
+    type: "",
+    message: "",
+  });
+
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+  ) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value,
+    });
+  };
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+
+    setLoading(true);
+    setStatus({ type: "", message: "" });
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY,
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          subject: `Portfolio Enquiry: ${formData.subject}`,
+          message: formData.message,
+          from_name: "Aarohi Modi Portfolio",
+        }),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Failed to send message.");
+      }
+
+      setStatus({
+        type: "success",
+        message: "Your message has been sent successfully!",
+      });
+
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        subject: "",
+        message: "",
+      });
+    } catch (error) {
+      setStatus({
+        type: "error",
+        message:
+          error instanceof Error
+            ? error.message
+            : "Something went wrong. Please try again.",
+      });
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <section
       id="contact"
@@ -147,14 +227,18 @@ function Contact() {
           </div>
 
           <div className="rounded-2xl bg-white p-6 shadow-sm border border-[#F0E2DF]">
-            <div className="grid grid-cols-1 sm:grid-cols-1 gap-4">
+            <form onSubmit={handleSubmit} className="grid grid-cols-1 gap-4">
               <div>
                 <label className="block mb-2 text-sm font-bold ml-1 text-[var(--contact-heading)]">
                   Your Name
                 </label>
                 <input
                   type="text"
+                  name="name"
+                  value={formData.name}
+                  onChange={handleChange}
                   placeholder="Enter your name"
+                  required
                   className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#D15D54]"
                 />
               </div>
@@ -164,7 +248,11 @@ function Contact() {
                 </label>
                 <input
                   type="email"
-                  placeholder="Enter your email"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  placeholder="Enter your Email"
+                  required
                   className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#D15D54]"
                 />
               </div>
@@ -173,8 +261,12 @@ function Contact() {
                   Phone
                 </label>
                 <input
-                  type="email"
+                  type="tel"
+                  name="phone"
+                  value={formData.phone}
+                  onChange={handleChange}
                   placeholder="Enter your Phone Number"
+                  required
                   className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#D15D54]"
                 />
               </div>
@@ -183,8 +275,12 @@ function Contact() {
                   Subject
                 </label>
                 <input
-                  type="email"
-                  placeholder="What is this Regarding ?"
+                  type="text"
+                  name="subject"
+                  value={formData.subject}
+                  onChange={handleChange}
+                  placeholder="Enter your Subject"
+                  required
                   className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#D15D54]"
                 />
               </div>
@@ -192,14 +288,38 @@ function Contact() {
                 <label className="block mb-2 text-sm font-bold ml-1 text-[var(--contact-heading)]">
                   Message
                 </label>
-                <textarea className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#D15D54]"></textarea>
+                <textarea
+                  name="message"
+                  value={formData.message}
+                  onChange={handleChange}
+                  placeholder="Write your message..."
+                  rows={5}
+                  required
+                  className="w-full rounded-lg border border-gray-200 px-4 py-3 outline-none focus:border-[#D15D54] resize-none"
+                />
               </div>
+              {status.message && (
+                <p
+                  className={`text-center font-medium ${
+                    status.type === "success"
+                      ? "text-green-600"
+                      : "text-red-600"
+                  }`}
+                >
+                  {status.message}
+                </p>
+              )}
               <div>
-                <button className="py-3 w-full bg-[#E56258] rounded-lg text-[20px] font-bold text-white flex gap-2 text-center justify-center items-center">
-                  Submit <Send />
+                <button
+                  type="submit"
+                  disabled={loading}
+                  className="py-3 w-full bg-[#E56258] rounded-lg text-[20px] font-bold text-white flex gap-2 justify-center items-center disabled:opacity-60"
+                >
+                  {loading ? "Sending..." : "Submit"}
+                  {!loading && <Send />}
                 </button>
               </div>
-            </div>
+            </form>
           </div>
         </div>
       </Container>

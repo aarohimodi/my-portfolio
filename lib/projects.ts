@@ -19,24 +19,24 @@ export const heroProjects = [
     textColor: "#C6463A",
     bgColor: "#FEF4F3",
   },
-  {
-    title: "Restaurant Management",
-    description:
-      "Manage staff salaries, daily income, and expenses in one simple restaurant management system.",
-    image: "/projects/restaurant.png",
-    tech: [
-      techIcons.nextjs,
-      techIcons.react,
-      techIcons.mongoDb,
-      techIcons.tailwind,
-    ],
-    liveUrl: "https://restaurant-management-software-ruddy.vercel.app/",
-    githubUrl: "https://github.com/aarohimodi/restaurant-management-software",
-    badge: "Client Project",
-    icon: Utensils,
-    textColor: "#FCB057",
-    bgColor: "#FDF6EB",
-  },
+  // {
+  //   title: "Restaurant Management",
+  //   description:
+  //     "Manage staff salaries, daily income, and expenses in one simple restaurant management system.",
+  //   image: "/projects/restaurant.png",
+  //   tech: [
+  //     techIcons.nextjs,
+  //     techIcons.react,
+  //     techIcons.mongoDb,
+  //     techIcons.tailwind,
+  //   ],
+  //   liveUrl: "https://restaurant-management-software-ruddy.vercel.app/",
+  //   githubUrl: "https://github.com/aarohimodi/restaurant-management-software",
+  //   badge: "Client Project",
+  //   icon: Utensils,
+  //   textColor: "#FCB057",
+  //   bgColor: "#FDF6EB",
+  // },
   {
     title: "Movie Booking",
     description:

@@ -124,7 +124,7 @@ function Navbar() {
           </button>
 
           {/* Contact Button */}
-          <a href="#contact" className="hidden sm:flex">
+          <Link href="#contact" className="hidden sm:flex">
             <button
               className={`cursor-pointer px-3 ml-2 py-2 rounded-lg text-[17px] transition-all duration-300 ${
                 scrolled
@@ -136,7 +136,7 @@ function Navbar() {
             >
               Contact Us
             </button>
-          </a>
+          </Link>
 
           {/* Mobile Menu Toggle */}
           {/* Mobile Menu Toggle */}

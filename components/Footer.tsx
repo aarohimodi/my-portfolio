@@ -81,7 +81,7 @@ function Footer() {
 
           {/* Bottom */}
           <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-gray-800 pt-6 text-sm text-gray-500 sm:flex-row">
-            <p>© 2026 Aarohi Modi. All rights reserved.</p>
+            <p>© 2026-2027 Aarohi Modi. All rights reserved.</p>
 
             <p>
               Built with <span className="text-[#D15D54]">Next.js</span> &

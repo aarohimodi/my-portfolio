@@ -76,7 +76,7 @@ function FeaturedProjects() {
                 title="Hero Projects"
                 description="Full-stack projects built with modern technologies and real-world functionality."
               />
-              <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-4 gap-5">
+              <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-5">
                 {heroProjects.map((item) => (
                   <HeroProjectCard
                     key={item.title}
@@ -87,7 +87,7 @@ function FeaturedProjects() {
                     image={item.image}
                     icon={item.icon}
                     tech={item.tech}
-                    badge={item.badge}
+                    // badge={item.badge}
                     textColor={item.textColor}
                     bgColor={item.bgColor}
                   />

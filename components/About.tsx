@@ -69,21 +69,20 @@ function About() {
             </div>
 
             <p className="mt-6 text-[var(--about-para)] leading-8">
-              I started my journey with Frontend Development using HTML, CSS and
-              JavaScript. After working professionally with WordPress for
-              several years, I decided to expand my skills into modern web
-              development. Today, I build applications using React, Next.js,
-              TypeScript and the MERN stack while continuously improving through
-              real-world projects.
-              <br />
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus
-              officiis sint error modi atque voluptatem expedita, eaque neque
-              minus ratione dolores laudantium incidunt, voluptatibus
-              exercitationem deserunt debitis dolorem nulla assumenda. Lorem
-              ipsum dolor sit amet consectetur adipisicing elit. Officiis velit
-              dignissimos laborum. Blanditiis nostrum, accusamus recusandae
-              libero asperiores vitae unde veritatis autem, cupiditate aliquid
-              rerum accusantium obcaecati vero architecto necessitatibus.
+              A Web Developer with 6+ years of experience in the web development
+              field. I started my career working with HTML, CSS, Bootstrap, and
+              PHP, gaining around 2 years of experience in building and managing
+              websites. After that, I moved into WordPress development, where I
+              have been working on different website projects and gaining
+              practical experience in web development. <br />
+              Over the past year, I've been focusing on expanding my skills in
+              modern web development and learning the MERN stack. I've been
+              building practical projects using React, Next.js, Node.js,
+              Express, and MongoDB to strengthen my understanding of frontend
+              and backend development. Now, I'm looking for opportunities as a
+              React or MERN Stack Developer where I can bring my previous web
+              development experience, apply my newly acquired skills, and
+              continue growing as a developer.
             </p>
             <div className="mt-10 flex gap-5">
               <Link href="#">
@@ -94,7 +93,7 @@ function About() {
               </Link>
               <Link href="https://github.com/aarohimodi">
                 {" "}
-                <button className="px-8 py-4 rounded-xl text-[var(--about-button-text)] bg-[var(--about-button-bg)]   font-medium hover:bg-neutral-800 transition-all duration-300">
+                <button className="cursor-pointer px-8 py-4 rounded-xl text-[var(--about-button-text)] bg-[var(--about-button-bg)]   font-medium hover:bg-neutral-800 transition-all duration-300">
                   Github
                 </button>
               </Link>

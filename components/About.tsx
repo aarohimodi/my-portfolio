@@ -85,12 +85,15 @@ function About() {
               continue growing as a developer.
             </p>
             <div className="mt-10 flex gap-5">
-              <Link href="#">
+              <a
+                href="/Aarohi_Modi_Resume.pdf"
+                download="Aarohi-Modi-Resume.pdf"
+              >
                 {" "}
-                <button className="px-8 py-4 rounded-xl text-[var(--about-button-text)] bg-[var(--about-button-bg)]   font-medium hover:bg-neutral-800 transition-all duration-300">
+                <button className="px-8 py-4 cursor-pointer rounded-xl text-[var(--about-button-text)] bg-[var(--about-button-bg)]   font-medium hover:bg-neutral-800 transition-all duration-300">
                   Download Resume
                 </button>
-              </Link>
+              </a>
               <Link href="https://github.com/aarohimodi">
                 {" "}
                 <button className="cursor-pointer px-8 py-4 rounded-xl text-[var(--about-button-text)] bg-[var(--about-button-bg)]   font-medium hover:bg-neutral-800 transition-all duration-300">

@@ -199,7 +199,7 @@ function Contact() {
                 <h4 className="font-bold text-[var(--contact-heading)]">
                   Location
                 </h4>
-                <p className="text-[var(--contact-para)]">Gurugram</p>
+                <p className="text-[var(--contact-para)]">Bikaner</p>
               </div>
             </div>
             <div>

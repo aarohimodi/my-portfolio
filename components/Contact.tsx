@@ -174,7 +174,7 @@ function Contact() {
                   Email
                 </h4>
                 <p className="text-[var(--contact-para)]">
-                  aarohimodi15@gmail.com
+                  technicalaarohi@gmail.com
                 </p>
               </div>
             </div>

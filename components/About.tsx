@@ -131,7 +131,7 @@ function About() {
                 <div className="mx-auto -mt-2 mb-3 w-4 h-4 rounded-full bg-white border-4 border-[#C98B82]" />
 
                 <span className="inline-block mt-5 px-5 py-2 rounded-lg bg-[#F8D78A] font-semibold">
-                  2019-2022
+                  2019-2021
                 </span>
                 <h4 className="mt-4 text-lg font-bold">
                   HTML, CSS & JavaScript
@@ -151,7 +151,7 @@ function About() {
                 <div className="mx-auto -mt-2 mb-3 w-4 h-4 rounded-full bg-white border-4 border-[#7C9BC4]" />
 
                 <span className="inline-block mt-5 px-5 py-2 rounded-lg bg-[#C9DCF0] font-semibold">
-                  2022-2025
+                  2021-2023
                 </span>
 
                 <h4 className="mt-4 text-lg font-bold">
@@ -173,14 +173,16 @@ function About() {
                 <div className="mx-auto -mt-2 mb-3 w-4 h-4 rounded-full bg-white border-4 border-[#91A96D]" />
 
                 <span className="inline-block mt-5 px-5 py-2 rounded-lg bg-[#D4E1BF] font-semibold">
-                  2025-2026
+                  2024-2025
                 </span>
 
-                <h4 className="mt-4 text-lg font-bold">React & MERN Stack</h4>
+                <h4 className="mt-4 text-lg font-bold">
+                  WordPress Maintenance
+                </h4>
 
                 <p className="mt-2 text-sm text-[var(--about-story-text)] leading-7">
-                  Learning React, Next.js, TypeScript, Node.js, Express and
-                  MongoDB while building real-world full-stack applications.
+                  Managed and maintained WordPress websites. Improved website
+                  performance and loading speed.
                 </p>
               </div>
               <div className="text-center">
@@ -193,14 +195,14 @@ function About() {
                 <div className="mx-auto -mt-2 mb-3 w-4 h-4 rounded-full bg-white border-4 border-[#8C7AA6]" />
 
                 <span className="inline-block mt-5 px-5 py-2 rounded-lg bg-[#DCCDE8] font-semibold">
-                  Beyond 2026
+                  2025-2026
                 </span>
 
-                <h4 className="mt-4 text-lg font-bold">Full Stack Developer</h4>
+                <h4 className="mt-4 text-lg font-bold">React & MERN Stack</h4>
 
                 <p className="mt-2 text-sm  text-[var(--about-story-text)] leading-7">
-                  Continuously growing as a developer and building scalable,
-                  impactful and user-focused applications.
+                  Learning React, Next.js, TypeScript, Node.js, Express and
+                  MongoDB while building real-world full-stack applications.
                 </p>
               </div>
             </div>
